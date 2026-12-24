@@ -1,138 +1,759 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
   <head>
+    <meta charset="utf-8">
     <title>Page Ruler</title>
     <link type="text/css" rel="stylesheet" href="options.css">
-    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link type="text/css" rel="stylesheet" href="resources/styles/help.css">
+    <link type="text/css" rel="stylesheet" href="resources/styles/cards.css">
+    <link type="text/css" rel="stylesheet" href="resources/styles/status.css">
+    <link type="text/css" rel="stylesheet" href="resources/styles/toolbar.css">
+    <link type="text/css" rel="stylesheet" href="resources/styles/metrics.css">
+    <link type="text/css" rel="stylesheet" href="resources/styles/responsive.css">
   </head>
   <body>
-    <div class="logo"></div>
     <div class="toolbar">
-			<table>
-				<tr>
-					<td id="reload" title="Reload UI">
-						<svg height="13" width="13" viewBox="0 0 512 512">
-							<path d="M281.525,228.102l104.758-78.042 c12.082-12.085,12.082-24.259,0-36.342L281.525,35.674c-3.274-2.359-7.359-3.725-11.723-3.725c-10.992,0-19.803,8.536-19.803,19.083  v35.429C144.611,86.737,59.205,172.046,59.205,277.258c0,105.396,85.672,190.793,191.248,190.793 c98.03,0,178.809-73.498,189.977-168.169c0.092-0.275,0.367-3.187,0.367-4.455c0-9.992-8.181-18.169-18.261-18.169h-45.793 c-14.993,0-26.349,10.355-27.893,18.986c-8.811,46.156-49.519,80.954-98.397,80.954c-55.329,0-100.127-44.701-100.127-99.94 c0-55.064,44.523-99.667,99.674-99.941v35.437c0,10.541,8.811,19.076,19.803,19.076C274.166,231.83,278.251,230.471,281.525,228.102 z"/>
-						</svg>
-					</td>
-				</tr>
+      <table>
         <tr>
-          <td id="theme" title="Dark | Light mode">
-            <svg width="11" height="11" viewBox="0 0 122.8799 122.8799">
+          <td id="reload" title="Reload this page" tabindex="0" role="button" aria-label="Reload this page">
+            <svg height="15" width="15" viewBox="0 0 512 512">
+              <path d="M281.525,228.102l104.758-78.042 c12.082-12.085,12.082-24.259,0-36.342L281.525,35.674c-3.274-2.359-7.359-3.725-11.723-3.725c-10.992,0-19.803,8.536-19.803,19.083  v35.429C144.611,86.737,59.205,172.046,59.205,277.258c0,105.396,85.672,190.793,191.248,190.793 c98.03,0,178.809-73.498,189.977-168.169c0.092-0.275,0.367-3.187,0.367-4.455c0-9.992-8.181-18.169-18.261-18.169h-45.793 c-14.993,0-26.349,10.355-27.893,18.986c-8.811,46.156-49.519,80.954-98.397,80.954c-55.329,0-100.127-44.701-100.127-99.94 c0-55.064,44.523-99.667,99.674-99.941v35.437c0,10.541,8.811,19.076,19.803,19.076C274.166,231.83,278.251,230.471,281.525,228.102 z"/>
+            </svg>
+          </td>
+        </tr>
+        <tr>
+          <td id="reset" title="Reset settings to their defaults" tabindex="0" role="button" aria-label="Reset settings to their defaults">
+            <svg width="15" height="15" viewBox="0 0 48 48">
+              <path d="M 9.8212753,13.365952 H 34.12766 V 20.455317 L 44.25532,10.327657 34.12766,0.199997 V 7.2893585 H 3.744681 V 22.987232 H 9.8212753 Z"/>
+              <path d="M 38.178723,34.634044 13.872338,34.634037 13.872339,27.544678 3.744681,37.672337 13.872339,47.8 13.87234,40.710639 44.255317,40.710637 44.255318,25.012763 38.178724,25.012764 Z"/>
+            </svg>
+          </td>
+        </tr>
+        <tr>
+          <td id="export" title="Export settings" tabindex="0" role="button" aria-label="Export settings">
+            <svg width="14" height="14" viewBox="0 0 128 128">
+              <path d="M 99.107143 7.0178571 L 99.107143 120.98214 L 120.16071 120.98214 L 120.16071 7.0178571 L 99.107143 7.0178571 z M 47.678571 27.821429 L 8.1428571 64 L 47.678571 100.17857 L 47.678571 75.517857 L 90.928571 75.517857 L 90.928571 52.482143 L 47.678571 52.482143 L 47.678571 27.821429 z"/>
+            </svg>
+          </td>
+        </tr>
+        <tr>
+          <td id="import" title="Import settings" tabindex="0" role="button" aria-label="Import settings">
+            <svg width="14" height="14" viewBox="0 0 128 128">
+              <path d="M 99.107143 7.0178571 L 99.107143 120.98214 L 120.16071 120.98214 L 120.16071 7.0178571 L 99.107143 7.0178571 z M 51.392857 27.821429 L 51.392857 52.482143 L 8.1428571 52.482143 L 8.1428571 75.517857 L 51.392857 75.517857 L 51.392857 100.17857 L 90.928571 64 L 51.392857 27.821429 z"/>
+            </svg>
+          </td>
+        </tr>
+        <tr>
+          <td id="style" title="Layout: tabs (click for the simple page)" tabindex="0" role="button" aria-label="Layout: tabs (click for the simple page)">
+            <svg class="icon-simple" width="15" height="15" viewBox="0 0 18 18">
+              <rect width="18" height="4" rx="1"/>
+              <rect y="7" width="18" height="4" rx="1"/>
+              <rect y="14" width="18" height="4" rx="1"/>
+            </svg>
+            <svg class="icon-tabs" width="15" height="15" viewBox="0 0 18 18">
+              <path d="M16,0 L2,0 C0.9,0 0,0.9 0,2 L0,16 C0,17.1 0.9,18 2,18 L16,18 C17.1,18 18,17.1 18,16 L18,2 C18,0.9 17.1,0 16,0 L16,0 Z M16,16 L2,16 L2,2 L9,2 L9,6 L16,6 L16,16 L16,16 Z"/>
+            </svg>
+          </td>
+        </tr>
+        <tr>
+          <td id="theme" title="Dark | Light mode" tabindex="0" role="button" aria-label="Toggle dark or light mode">
+            <svg width="13" height="13" viewBox="0 0 122.8799 122.8799">
               <path d="M 63.550085,1.4875858 A 60.101027,60.101027 0 0 0 3.45,61.587666 60.101027,60.101027 0 0 0 63.550085,121.6899 60.101027,60.101027 0 0 0 119.56373,83.196612 50.463617,50.463617 0 0 1 102.0998,86.352622 50.463617,50.463617 0 0 1 51.637166,35.887862 50.463617,50.463617 0 0 1 65.189815,1.5691534 60.101027,60.101027 0 0 0 63.550085,1.4875858 Z"/>
             </svg>
           </td>
         </tr>
-				<tr>
-					<td id="support" title="Open support page">
-						<svg height="12" width="12" viewBox="0 0 1792 1792">
-							<path d="M1088 1256v240q0 16-12 28t-28 12h-240q-16 0-28-12t-12-28v-240q0-16 12-28t28-12h240q16 0 28 12t12 28zm316-600q0 54-15.5 101t-35 76.5-55 59.5-57.5 43.5-61 35.5q-41 23-68.5 65t-27.5 67q0 17-12 32.5t-28 15.5h-240q-15 0-25.5-18.5t-10.5-37.5v-45q0-83 65-156.5t143-108.5q59-27 84-56t25-76q0-42-46.5-74t-107.5-32q-65 0-108 29-35 25-107 115-13 16-31 16-12 0-25-8l-164-125q-13-10-15.5-25t5.5-28q160-266 464-266 80 0 161 31t146 83 106 127.5 41 158.5z"/>
-						</svg>
-					</td>
-				</tr>
-				<tr>
-					<td id="donation" title="Make a donation">
-						<svg height="12" width="12" viewBox="-0.709 -11.555 141.732 141.732">
-							<path d="M140.314,37.654C140.314,16.858,123.402,0,102.537,0c-13.744,0-25.77,7.317-32.379,18.255C63.549,7.317,51.521,0,37.777,0 C16.912,0,0,16.858,0,37.654c0,10.821,4.588,20.57,11.922,27.438h-0.01l54.084,51.584c0.992,1.188,2.48,1.945,4.148,1.945 c1.545,0,2.936-0.653,3.92-1.696l54.346-51.833h-0.016C135.729,58.225,140.314,48.476,140.314,37.654"/>
-						</svg>
-					</td>
-				</tr>
-			</table>
-		</div>
-    <div class="content">
-      <table class="settings">
-        <tr class="header">
-          <td>
-			<span class="icon">⬤</span>
-			<span class="name">Settings</span>
-		  </td>
-          <td></td>
-          <td colspan="2">Note</td>
-        </tr>
         <tr>
-          <td>
-            <label for="scroll">Move Metrics</label>
-          </td>
-          <td>
-            <input type="checkbox" id="scroll">
-          </td>
-          <td colspan="2" class="note">
-            Move metrics placement as the page scrolls in X or Y directions
+          <td id="support" title="Open support page" tabindex="0" role="button" aria-label="Open support page">
+            <svg height="13" width="13" viewBox="0 0 1792 1792">
+              <path d="M1088 1256v240q0 16-12 28t-28 12h-240q-16 0-28-12t-12-28v-240q0-16 12-28t28-12h240q16 0 28 12t12 28zm316-600q0 54-15.5 101t-35 76.5-55 59.5-57.5 43.5-61 35.5q-41 23-68.5 65t-27.5 67q0 17-12 32.5t-28 15.5h-240q-15 0-25.5-18.5t-10.5-37.5v-45q0-83 65-156.5t143-108.5q59-27 84-56t25-76q0-42-46.5-74t-107.5-32q-65 0-108 29-35 25-107 115-13 16-31 16-12 0-25-8l-164-125q-13-10-15.5-25t5.5-28q160-266 464-266 80 0 161 31t146 83 106 127.5 41 158.5z"/>
+            </svg>
           </td>
         </tr>
         <tr>
-          <td>
-            <label for="scroll">Auto Color Adjustment</label>
+          <td id="donation" title="Make a donation" tabindex="0" role="button" aria-label="Make a donation">
+            <svg height="13" width="13" viewBox="-0.709 -11.555 141.732 141.732">
+              <path d="M140.314,37.654C140.314,16.858,123.402,0,102.537,0c-13.744,0-25.77,7.317-32.379,18.255C63.549,7.317,51.521,0,37.777,0 C16.912,0,0,16.858,0,37.654c0,10.821,4.588,20.57,11.922,27.438h-0.01l54.084,51.584c0.992,1.188,2.48,1.945,4.148,1.945 c1.545,0,2.936-0.653,3.92-1.696l54.346-51.833h-0.016C135.729,58.225,140.314,48.476,140.314,37.654"/>
+            </svg>
           </td>
-          <td>
-            <input type="checkbox" id="adjust">
-          </td>
-          <td colspan="2" class="note">
-            Auto-adjust line colors for optimal visibility across light and dark pages
-          </td>
-        </tr>
-      </table>
-      <table class="metrics">
-        <tr class="header">
-          <td>
-			<span class="icon">⬤</span>
-			<span class="name">Placements</span>
-		  </td>
-          <td></td>
-          <td colspan="2">Screenshots</td>
-        </tr>
-        <tr>
-          <td>
-            <label for="grayscale">Metrics Placement #1 - Grayscale</label>
-          </td>
-          <td>
-            <input type="checkbox" id="grayscale">
-          </td>
-          <td class="grayscale-1"></td>
-          <td class="grayscale-2"></td>
-        </tr>
-        <tr>
-          <td>
-            <label for="colorful">Metrics Placement #2 - Colorful</label>
-          </td>
-          <td>
-            <input type="checkbox" id="colorful">
-          </td>
-          <td class="colorful-1"></td>
-          <td class="colorful-2"></td>
-        </tr>
-        <tr>
-          <td>
-            <label for="circular">Metrics Placement #3 - Circular</label>
-          </td>
-          <td>
-            <input type="checkbox" id="circular">
-          </td>
-          <td class="circular-1"></td>
-          <td class="circular-2"></td>
-        </tr>
-        <tr>
-          <td>
-            <label for="linear">Metrics Placement #4 - Linear</label>
-          </td>
-          <td>
-            <input type="checkbox" id="linear">
-          </td>
-          <td class="linear-1"></td>
-          <td class="linear-2"></td>
-        </tr>
-        <tr>
-          <td>
-            <label for="angular">Metrics Placement #5 - Angular</label>
-          </td>
-          <td>
-            <input type="checkbox" id="angular">
-          </td>
-          <td class="angular-1"></td>
-          <td class="angular-2"></td>
         </tr>
       </table>
     </div>
+    <div class="logo"></div>
+    <div class="content">
+      <div class="tabs" role="tablist">
+        <button id="tab-settings" role="tab" aria-selected="false" aria-controls="panel-settings">Settings</button>
+        <button id="tab-placement" role="tab" aria-selected="true" aria-controls="panel-placement" class="active">Placement</button>
+        <button id="tab-ruler" role="tab" aria-selected="false" aria-controls="panel-ruler">Ruler Style</button>
+        <button id="tab-help" role="tab" aria-selected="false" aria-controls="panel-help">Help</button>
+      </div>
+      <div class="panels" id="panel-settings" role="tabpanel">
+        <details class="card" id="section-settings" open>
+          <summary class="head">Settings</summary>
+          <div class="row">
+            <label for="adjust">
+              <span class="name">Auto Color Adjustment</span>
+              <span class="note">Auto-adjust line colors for optimal visibility across light and dark pages</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="adjust" aria-label="Open help: Auto Color Adjustment" title="Open help: Auto Color Adjustment">?</button>
+            <input type="checkbox" id="adjust">
+          </div>
+          <div class="row">
+            <label for="darktheme">
+              <span class="name">Dark Theme</span>
+              <span class="note">Use the dark theme on this page (the moon button works too)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="darktheme" aria-label="Open help: Dark Theme" title="Open help: Dark Theme">?</button>
+            <input type="checkbox" id="darktheme">
+          </div>
+          <div class="row">
+            <label for="pagewidth">
+              <span class="name">Options Page Width</span>
+              <span class="note">How wide the content area is on this options page: Narrow, Normal, Wide or Full width</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="pagewidth" aria-label="Open help: Options Page Width" title="Open help: Options Page Width">?</button>
+            <select id="pagewidth">
+              <option value="narrow">Narrow</option>
+              <option value="normal">Normal</option>
+              <option value="wide">Wide</option>
+              <option value="full">Full width</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="snap">
+              <span class="name">Snap to Elements</span>
+              <span class="note">Hover highlights the element under the cursor; click measures it exactly (hold Alt to measure freely)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="snap" aria-label="Open help: Snap to Elements" title="Open help: Snap to Elements">?</button>
+            <input type="checkbox" id="snap">
+          </div>
+          <div class="row">
+            <label for="rulers">
+              <span class="name">Edge Rulers</span>
+              <span class="note">Show gauges along the top and left edges in the selected unit while measuring (hidden by default; you can also tick Gauges in the on-page settings card)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulers" aria-label="Open help: Edge Rulers" title="Open help: Edge Rulers">?</button>
+            <input type="checkbox" id="rulers">
+          </div>
+          <div class="row">
+            <label for="rulerunit">
+              <span class="name">Units</span>
+              <span class="note">Unit used for measurements, labels, copy and edge rulers: Pixels, Millimeters, Centimeters, Inches, Points or Picas</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerunit" aria-label="Open help: Units" title="Open help: Units">?</button>
+            <select id="rulerunit">
+              <option value="px">Pixels (px)</option>
+              <option value="mm">Millimeters (mm)</option>
+              <option value="cm">Centimeters (cm)</option>
+              <option value="in">Inches (in)</option>
+              <option value="pt">Points (pt)</option>
+              <option value="pc">Picas (pc)</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerunitcard">
+              <span class="name">Show Units in On-Page Card</span>
+              <span class="note">Show the Units dropdown in the on-page settings card so you can switch units while measuring; turn off to keep the card shorter</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerunitcard" aria-label="Open help: Show Units in On-Page Card" title="Open help: Show Units in On-Page Card">?</button>
+            <input type="checkbox" id="rulerunitcard">
+          </div>
+          <div class="row">
+            <label for="rem">
+              <span class="name">Show rem Values</span>
+              <span class="note">Also show each value converted to rem next to the selected unit (based on the page root font size)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rem" aria-label="Open help: Show rem Values" title="Open help: Show rem Values">?</button>
+            <input type="checkbox" id="rem">
+          </div>
+          <div class="row">
+            <label for="big">
+              <span class="name">Large Previews</span>
+              <span class="note">Show the full-size placement preview images for each style instead of the compact thumbnails</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="big" aria-label="Open help: Large Previews" title="Open help: Large Previews">?</button>
+            <input type="checkbox" id="big">
+          </div>
+          <div class="row">
+            <label for="pointers">
+              <span class="name">Show Help Buttons</span>
+              <span class="note">Show the small ? button next to settings; it opens the matching Help article</span>
+            </label>
+            <input type="checkbox" id="pointers">
+          </div>
+          <div class="row">
+            <label for="quickplacement">
+              <span class="name">Quick Placement Buttons</span>
+              <span class="note">Show shortcut buttons in the Placement section to pick a placement and scroll to its card</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="quickplacement" aria-label="Open help: Quick Placement Buttons" title="Open help: Quick Placement Buttons">?</button>
+            <input type="checkbox" id="quickplacement">
+          </div>
+          <div class="row">
+            <label for="movetop">
+              <span class="name">Back to Top Button</span>
+              <span class="note">Show a floating Back to top button in the corner once you scroll down the Placement section</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="movetop" aria-label="Open help: Back to Top Button" title="Open help: Back to Top Button">?</button>
+            <input type="checkbox" id="movetop">
+          </div>
+        </details>
+      </div>
+      <div class="panels active" id="panel-placement" role="tabpanel">
+        <details class="card" id="section-placement" open>
+          <summary class="head">Placement</summary>
+          <div class="quick" role="group" aria-label="Quick placement">
+            <button type="button" class="quick-btn active" data-placement="grayscale" aria-pressed="true" draggable="true">Grayscale</button>
+            <button type="button" class="quick-btn" data-placement="colorful" aria-pressed="false" draggable="true">Colorful</button>
+            <button type="button" class="quick-btn" data-placement="circular" aria-pressed="false" draggable="true">Circular</button>
+            <button type="button" class="quick-btn" data-placement="linear" aria-pressed="false" draggable="true">Linear</button>
+            <button type="button" class="quick-btn" data-placement="angular" aria-pressed="false" draggable="true">Angular</button>
+            <button type="button" class="quick-btn" data-placement="minimal" aria-pressed="false" draggable="true">Minimal</button>
+            <button type="button" class="quick-btn" data-placement="guides" aria-pressed="false" draggable="true">Guides</button>
+            <button type="button" class="quick-btn" data-placement="percent" aria-pressed="false" draggable="true">Percent</button>
+            <button type="button" class="quick-btn" data-placement="spotlight" aria-pressed="false" draggable="true">Spotlight</button>
+            <button type="button" class="quick-btn" data-placement="ticks" aria-pressed="false" draggable="true">Rulers</button>
+            <button type="button" class="quick-btn" data-placement="insets" aria-pressed="false" draggable="true">Insets</button>
+            <button type="button" class="quick-btn" data-placement="area" aria-pressed="false" draggable="true">Area</button>
+          </div>
+          <div class="row">
+            <label for="scroll">
+              <span class="name">Move Metrics</span>
+              <span class="note">Move metrics placement as the page scrolls in X or Y directions</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="scroll" aria-label="Open help: Move Metrics" title="Open help: Move Metrics">?</button>
+            <input type="checkbox" id="scroll">
+          </div>
+          <div class="metrics" id="metrics">
+            <div class="metric">
+              <div class="previews">
+                <img src="images/grayscale-1.png" alt="">
+                <img src="images/grayscale-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="grayscale">
+                  <span class="name">Grayscale</span>
+                  <span class="note">Neutral labels along the box edges and corners</span>
+                </label>
+                <input type="radio" name="placement" id="grayscale" checked>
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/colorful-1.png" alt="">
+                <img src="images/colorful-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="colorful">
+                  <span class="name">Colorful</span>
+                  <span class="note">Colored tags for start, size and end points</span>
+                </label>
+                <input type="radio" name="placement" id="colorful">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/circular-1.png" alt="">
+                <img src="images/circular-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="circular">
+                  <span class="name">Circular</span>
+                  <span class="note">Diagonal line across the box with a radius label</span>
+                </label>
+                <input type="radio" name="placement" id="circular">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/linear-1.png" alt="">
+                <img src="images/linear-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="linear">
+                  <span class="name">Linear</span>
+                  <span class="note">Diagonal line with round handles and diagonal length</span>
+                </label>
+                <input type="radio" name="placement" id="linear">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/angular-1.png" alt="">
+                <img src="images/angular-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="angular">
+                  <span class="name">Angular</span>
+                  <span class="note">Right triangle showing the diagonal angle in degrees</span>
+                </label>
+                <input type="radio" name="placement" id="angular">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/minimal-1.png" alt="">
+                <img src="images/minimal-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="minimal">
+                  <span class="name">Minimal</span>
+                  <span class="note">Outline only, centered size pill and corner position</span>
+                </label>
+                <input type="radio" name="placement" id="minimal">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/guides-1.png" alt="">
+                <img src="images/guides-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="guides">
+                  <span class="name">Guides</span>
+                  <span class="note">Full-screen guide lines with coordinates at the edges</span>
+                </label>
+                <input type="radio" name="placement" id="guides">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/percent-1.png" alt="">
+                <img src="images/percent-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="percent">
+                  <span class="name">Percent</span>
+                  <span class="note">Size in pixels and as a % of the browser window</span>
+                </label>
+                <input type="radio" name="placement" id="percent">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/spotlight-1.png" alt="">
+                <img src="images/spotlight-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="spotlight">
+                  <span class="name">Spotlight</span>
+                  <span class="note">Dims the page outside the box with a size pill and corner tag</span>
+                </label>
+                <input type="radio" name="placement" id="spotlight">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/ticks-1.png" alt="">
+                <img src="images/ticks-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="ticks">
+                  <span class="name">Rulers</span>
+                  <span class="note">Tick bands on the top and left edges mark the box</span>
+                </label>
+                <input type="radio" name="placement" id="ticks">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/insets-1.png" alt="">
+                <img src="images/insets-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="insets">
+                  <span class="name">Insets</span>
+                  <span class="note">Gaps between the box and each edge of the browser window</span>
+                </label>
+                <input type="radio" name="placement" id="insets">
+              </div>
+            </div>
+            <div class="metric">
+              <div class="previews">
+                <img src="images/area-1.png" alt="">
+                <img src="images/area-2.png" alt="">
+              </div>
+              <div class="line">
+                <label for="area">
+                  <span class="name">Area</span>
+                  <span class="note">Size in pixels plus total area in square pixels</span>
+                </label>
+                <input type="radio" name="placement" id="area">
+              </div>
+            </div>
+          </div>
+          <div class="totop-row" id="totoprow">
+            <button type="button" class="totop" id="totop">Back to top</button>
+          </div>
+        </details>
+      </div>
+      <div class="panels" id="panel-ruler" role="tabpanel">
+        <details class="card" id="section-ruler" open>
+          <summary class="head">Ruler Style</summary>
+          <div class="row">
+            <label for="rulertheme">
+              <span class="name">Ruler Colors</span>
+              <span class="note">Auto matches each page: light bars on dark pages, dark bars on light pages. Light and Dark force one look everywhere.</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulertheme" aria-label="Open help: Ruler Colors" title="Open help: Ruler Colors">?</button>
+            <select id="rulertheme">
+              <option value="auto">Auto (match page)</option>
+              <option value="light">Light bars</option>
+              <option value="dark">Dark bars</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulercolor">
+              <span class="name">Ruler Highlight</span>
+              <span class="note">Color of the cursor marks that slide along the top and left ruler bars</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulercolor" aria-label="Open help: Ruler Highlight" title="Open help: Ruler Highlight">?</button>
+            <select id="rulercolor">
+              <option value="yellow">Yellow</option>
+              <option value="blue">Blue</option>
+              <option value="green">Green</option>
+              <option value="red">Red</option>
+              <option value="pink">Pink</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerlines">
+              <span class="name">Ruler Lines</span>
+              <span class="note">How strong the tick lines look along the top and left ruler bars</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerlines" aria-label="Open help: Ruler Lines" title="Open help: Ruler Lines">?</button>
+            <select id="rulerlines">
+              <option value="soft">Soft</option>
+              <option value="medium">Medium</option>
+              <option value="strong">Strong</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerwidth">
+              <span class="name">Guide Line Width</span>
+              <span class="note">Thickness of the four full-screen guide lines in the Guides style</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerwidth" aria-label="Open help: Guide Line Width" title="Open help: Guide Line Width">?</button>
+            <select id="rulerwidth">
+              <option value="1px">1px</option>
+              <option value="2px">2px</option>
+              <option value="3px">3px</option>
+              <option value="4px">4px</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulersize">
+              <span class="name">Ruler Size</span>
+              <span class="note">Thickness of the ruler bars and the size of their numbers</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulersize" aria-label="Open help: Ruler Size" title="Open help: Ruler Size">?</button>
+            <select id="rulersize">
+              <option value="small">Small</option>
+              <option value="normal">Normal</option>
+              <option value="large">Large</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="ruleropacity">
+              <span class="name">Ruler Opacity</span>
+              <span class="note">How see-through the ruler bars are: Soft is fainter, Solid is fully opaque</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="ruleropacity" aria-label="Open help: Ruler Opacity" title="Open help: Ruler Opacity">?</button>
+            <select id="ruleropacity">
+              <option value="soft">Soft</option>
+              <option value="normal">Normal</option>
+              <option value="solid">Solid</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerfont">
+              <span class="name">Ruler Font</span>
+              <span class="note">Font used for the measurement labels, the edge ruler numbers and the top-left info bar</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerfont" aria-label="Open help: Ruler Font" title="Open help: Ruler Font">?</button>
+            <select id="rulerfont">
+              <option value="system">System</option>
+              <option value="sans">Sans</option>
+              <option value="verdana">Verdana</option>
+              <option value="tahoma">Tahoma</option>
+              <option value="trebuchet">Trebuchet MS</option>
+              <option value="serif">Serif</option>
+              <option value="times">Times New Roman</option>
+              <option value="palatino">Palatino</option>
+              <option value="mono">Mono</option>
+              <option value="courier">Courier New</option>
+              <option value="comic">Comic Sans MS</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerlabelsize">
+              <span class="name">Label Font Size</span>
+              <span class="note">Text size of the measurement labels on the page (the floating boxes, guides, percent, ticks, insets and area readouts)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerlabelsize" aria-label="Open help: Label Font Size" title="Open help: Label Font Size">?</button>
+            <select id="rulerlabelsize">
+              <option value="10px">10px</option>
+              <option value="11px">11px</option>
+              <option value="12px">12px</option>
+              <option value="13px">13px</option>
+              <option value="14px">14px</option>
+              <option value="15px">15px</option>
+              <option value="16px">16px</option>
+              <option value="18px">18px</option>
+              <option value="20px">20px</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerlabelweight">
+              <span class="name">Label Font Weight</span>
+              <span class="note">Thickness of the measurement label text from Light (300) to Black (900)</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerlabelweight" aria-label="Open help: Label Font Weight" title="Open help: Label Font Weight">?</button>
+            <select id="rulerlabelweight">
+              <option value="300">Light (300)</option>
+              <option value="400">Normal (400)</option>
+              <option value="500">Medium (500)</option>
+              <option value="600">Semibold (600)</option>
+              <option value="700">Bold (700)</option>
+              <option value="800">Extra Bold (800)</option>
+              <option value="900">Black (900)</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerlabelcolor">
+              <span class="name">Label Font Color</span>
+              <span class="note">Text color of the measurement labels on the page</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerlabelcolor" aria-label="Open help: Label Font Color" title="Open help: Label Font Color">?</button>
+            <select id="rulerlabelcolor">
+              <option value="default">Default</option>
+              <option value="black">Black</option>
+              <option value="darkgray">Dark Gray</option>
+              <option value="gray">Gray</option>
+              <option value="brown">Brown</option>
+              <option value="red">Red</option>
+              <option value="orange">Orange</option>
+              <option value="gold">Gold</option>
+              <option value="green">Green</option>
+              <option value="teal">Teal</option>
+              <option value="blue">Blue</option>
+              <option value="indigo">Indigo</option>
+              <option value="purple">Purple</option>
+              <option value="pink">Pink</option>
+            </select>
+          </div>
+          <div class="row">
+            <label for="rulerinfo">
+              <span class="name">Show Info Bar</span>
+              <span class="note">Show the yellow info bar at the top-left while measuring; turn it off to hide it completely for a clean page</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerinfo" aria-label="Open help: Show Info Bar" title="Open help: Show Info Bar">?</button>
+            <input type="checkbox" id="rulerinfo">
+          </div>
+          <div class="row">
+            <label for="rulerinfogrow">
+              <span class="name">Grow Info Bar</span>
+              <span class="note">Let the yellow info bar widen to fit longer readouts (up to 480px). Turn off to keep the compact 230px width; extra text is shortened with …</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerinfogrow" aria-label="Open help: Grow Info Bar" title="Open help: Grow Info Bar">?</button>
+            <input type="checkbox" id="rulerinfogrow">
+          </div>
+          <div class="row">
+            <label for="rulertool">
+              <span class="name">Show On-Page Button</span>
+              <span class="note">Show the sliders button in the measuring info bar; it opens the on-page card right on the page</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulertool" aria-label="Open help: Show On-Page Button" title="Open help: Show On-Page Button">?</button>
+            <input type="checkbox" id="rulertool">
+          </div>
+          <div class="row">
+            <label for="rulerpanel">
+              <span class="name">On-Page Button</span>
+              <span class="note">Choose what the on-page button opens: Placement or Ruler Style controls</span>
+            </label>
+            <button type="button" class="help-pointer" data-help="rulerpanel" aria-label="Open help: On-Page Button" title="Open help: On-Page Button">?</button>
+            <select id="rulerpanel">
+              <option value="placement">Placement</option>
+              <option value="style">Ruler Style</option>
+            </select>
+          </div>
+        </details>
+      </div>
+      <div class="panels" id="panel-help" role="tabpanel">
+        <details class="card" id="section-help" open>
+          <summary class="head">Help</summary>
+          <div class="help" id="helpbody">
+            <div class="help-header">
+              <button type="button" class="help-back" id="help-back">Back to options</button>
+            </div>
+            <article class="help-article" id="help-getting-started">
+              <h3>Getting started</h3>
+              <p>Click the Page Ruler icon in the toolbar to turn measuring on: <span class="key">ON</span>. Drag on the page to draw a box, drag again to re-measure, and press <span class="key">Esc</span> (or click the icon again) to turn it off.</p>
+            </article>
+            <article class="help-article" id="help-adjust">
+              <h3><button type="button" class="help-goto" data-goto="adjust">Auto Color Adjustment</button></h3>
+              <p>Picks line colors that stay readable on light and dark pages. Turn it off to keep one fixed palette everywhere.</p>
+            </article>
+            <article class="help-article" id="help-darktheme">
+              <h3><button type="button" class="help-goto" data-goto="darktheme">Dark Theme</button></h3>
+              <p>Uses the dark theme on this options page. The moon button in the toolbar does the same.</p>
+            </article>
+            <article class="help-article" id="help-pagewidth">
+              <h3><button type="button" class="help-goto" data-goto="pagewidth">Options Page Width</button></h3>
+              <p>Sets how wide the content area of this options page can grow: Narrow, Normal, Wide or Full width. On small windows it still shrinks to fit.</p>
+            </article>
+            <article class="help-article" id="help-quickplacement">
+              <h3><button type="button" class="help-goto" data-goto="quickplacement">Quick Placement Buttons</button></h3>
+              <p>Shows a row of shortcut buttons at the top of the Placement section. Click one to select that placement and smoothly scroll to its preview card. Drag one shortcut button onto another to reorder the buttons and move that placement's tile to the new position; the saved order stays after reload and travels with settings export and import.</p>
+            </article>
+            <article class="help-article" id="help-movetop">
+              <h3><button type="button" class="help-goto" data-goto="movetop">Back to Top Button</button></h3>
+              <p>Shows a floating Back to top button in the bottom-right corner once you scroll down the Placement section. It stays visible while you browse the tiles; click it to jump back to the top of the list quickly.</p>
+            </article>
+            <article class="help-article" id="help-scroll">
+              <h3><button type="button" class="help-goto" data-goto="scroll">Move Metrics</button></h3>
+              <p>Makes the metric labels follow the page while it scrolls in X or Y directions, so the box stays readable on long pages.</p>
+            </article>
+            <article class="help-article" id="help-big">
+              <h3><button type="button" class="help-goto" data-goto="big">Large Previews</button></h3>
+              <p>Shows the full-size preview images for every placement style instead of the compact thumbnails.</p>
+            </article>
+            <article class="help-article" id="help-snap">
+              <h3><button type="button" class="help-goto" data-goto="snap">Snap to Elements</button></h3>
+              <p>Hovering highlights the element under the cursor and a click measures it exactly - no dragging needed. Hold <span class="key">Alt</span> while clicking to measure freely instead.</p>
+            </article>
+            <article class="help-article" id="help-rulers">
+              <h3><button type="button" class="help-goto" data-goto="rulers">Edge Rulers</button></h3>
+              <p>Gauges along the top and left edges in the selected Units setting, with round tick labels (for example 100px, 50mm or 1in) and markers that follow the cursor. They rebuild on window resize and when the unit changes. They start hidden; turn them on here or tick Gauges in the on-page settings card opened from the yellow top-left bar while measuring.</p>
+            </article>
+            <article class="help-article" id="help-rulerunit">
+              <h3><button type="button" class="help-goto" data-goto="rulerunit">Units</button></h3>
+              <p>Chooses the unit shown by every placement style, the yellow info bar, the snap hover readout, copied text and the edge rulers: Pixels (px), Millimeters (mm), Centimeters (cm), Inches (in), Points (pt) or Picas (pc). Area totals use squared units such as cm², and Percent keeps its browser-window percentage row. Pixels are the default and keep the classic look. These are CSS reference units (1in = 96px, 1cm = 96/2.54px), so mm, cm and in are not calibrated to your physical screen. The existing Show rem Values option adds rem as a second readout next to whichever unit you pick.</p>
+            </article>
+            <article class="help-article" id="help-rulerunitcard">
+              <h3><button type="button" class="help-goto" data-goto="rulerunitcard">Show Units in On-Page Card</button></h3>
+              <p>Shows the Units dropdown inside the on-page settings card (opened from the yellow info bar) in both Placement and Ruler Style modes, so you can switch units while measuring. Turn it off to hide that dropdown and keep the card shorter; the Units setting on this page still works.</p>
+            </article>
+            <article class="help-article" id="help-rulertheme">
+              <h3><button type="button" class="help-goto" data-goto="rulertheme">Ruler Colors</button></h3>
+              <p>Picks the look of the edge rulers. Auto uses light bars with dark lines on light pages and dark bars with light lines on dark pages. Choose Light bars or Dark bars to force one look everywhere.</p>
+            </article>
+            <article class="help-article" id="help-rulercolor">
+              <h3><button type="button" class="help-goto" data-goto="rulercolor">Ruler Highlight</button></h3>
+              <p>Chooses the color of the thin cursor marks that follow the mouse along the top and left ruler bars.</p>
+            </article>
+            <article class="help-article" id="help-rulerlines">
+              <h3><button type="button" class="help-goto" data-goto="rulerlines">Ruler Lines</button></h3>
+              <p>Controls how strong the tick lines are in the top and left ruler bars: Soft is the quietest, Medium sits in between, and Strong is the boldest.</p>
+            </article>
+            <article class="help-article" id="help-rulerwidth">
+              <h3><button type="button" class="help-goto" data-goto="rulerwidth">Guide Line Width</button></h3>
+              <p>Sets how thick the four full-screen guide lines are in the Guides style: 1px, 2px, 3px or 4px. 2px is the default and keeps the lines easy to see on both light and dark pages. Changes apply right away while measuring.</p>
+            </article>
+            <article class="help-article" id="help-rulersize">
+              <h3><button type="button" class="help-goto" data-goto="rulersize">Ruler Size</button></h3>
+              <p>Sets how thick the edge ruler bars are and how big their numbers are: Small, Normal or Large. The rulers redraw as soon as you pick a size while measuring.</p>
+            </article>
+            <article class="help-article" id="help-ruleropacity">
+              <h3><button type="button" class="help-goto" data-goto="ruleropacity">Ruler Opacity</button></h3>
+              <p>Sets how see-through the top and left ruler bars are. Soft lets more of the page show through, Normal is the balanced default, and Solid makes the bars fully opaque.</p>
+            </article>
+            <article class="help-article" id="help-rulerfont">
+              <h3><button type="button" class="help-goto" data-goto="rulerfont">Ruler Font</button></h3>
+              <p>Picks the font for the measurement labels, the edge ruler numbers and the top-left info bar: System, Sans, Verdana, Tahoma, Trebuchet MS, Serif, Times New Roman, Palatino, Mono, Courier New or Comic Sans MS. All fonts are built into your system, nothing is downloaded, so results can vary slightly between Windows, macOS and Linux.</p>
+            </article>
+            <article class="help-article" id="help-rulerlabelsize">
+              <h3><button type="button" class="help-goto" data-goto="rulerlabelsize">Label Font Size</button></h3>
+              <p>Sets the text size of the measurement labels on the page, from 10px up to 20px. The default is 14px in Chrome and 13px in Firefox. The label boxes and pills grow and shrink with the text so nothing gets clipped. The edge ruler numbers keep their own Ruler Size setting and the yellow info bar stays at its own size.</p>
+            </article>
+            <article class="help-article" id="help-rulerlabelweight">
+              <h3><button type="button" class="help-goto" data-goto="rulerlabelweight">Label Font Weight</button></h3>
+              <p>Sets how thick the measurement label text looks: Light (300), Normal (400, the default in Chrome and Firefox), Medium (500), Semibold (600), Bold (700), Extra Bold (800) or Black (900). Some fonts on your system only have a few weights, so the browser picks the nearest one it has.</p>
+            </article>
+            <article class="help-article" id="help-rulerlabelcolor">
+              <h3><button type="button" class="help-goto" data-goto="rulerlabelcolor">Label Font Color</button></h3>
+              <p>Picks the text color of the measurement labels on the page: Default (near-black), Black, Dark Gray, Gray, Brown, Red, Orange, Gold, Green, Teal, Blue, Indigo, Purple or Pink. Every choice stays readable on the white label background. Changes apply right away while measuring.</p>
+            </article>
+            <article class="help-article" id="help-rulerinfo">
+              <h3><button type="button" class="help-goto" data-goto="rulerinfo">Show Info Bar</button></h3>
+              <p>The yellow bar at the top-left shows the current measurement and the on-page button. Its settings card includes the Gauges check box that shows or hides the edge gauges. Turn this option off to hide the whole bar; measuring still works and <span class="key">Esc</span> still exits ruler mode.</p>
+            </article>
+            <article class="help-article" id="help-rulerinfogrow">
+              <h3><button type="button" class="help-goto" data-goto="rulerinfogrow">Grow Info Bar</button></h3>
+              <p>Lets the yellow info bar widen to fit longer readouts (for example in mm or cm, or when hovering an element with a long id), up to 480px or the window width. Turn it off to keep the compact 230px width; extra text is then shortened with an ellipsis. On by default.</p>
+            </article>
+            <article class="help-article" id="help-rulertool">
+              <h3><button type="button" class="help-goto" data-goto="rulertool">Show On-Page Button</button></h3>
+              <p>The small sliders button in the info bar opens a quick card right on the page, so you can toggle Gauges and change settings without leaving the page. Click the button again or press <span class="key">Esc</span> to close the card. Turn this option off to keep only the plain info bar.</p>
+            </article>
+            <article class="help-article" id="help-rulerpanel">
+              <h3><button type="button" class="help-goto" data-goto="rulerpanel">On-Page Button</button></h3>
+              <p>Chooses what the on-page button opens. Both modes include the Gauges switch, and the Units dropdown when Show Units in On-Page Card is on. Placement also shows a quick Placement dropdown and the Move Metrics switch; Ruler Style also shows Colors, Highlight, Lines, Width, Size, Opacity, Font, Label Size, Label Weight and Label Color. Changes apply instantly and are saved, so this options page shows them too. Click the button again or press <span class="key">Esc</span> to close the card.</p>
+            </article>
+            <article class="help-article" id="help-rem">
+              <h3><button type="button" class="help-goto" data-goto="rem">Show rem Values</button></h3>
+              <p>Also shows each value converted to rem next to the selected unit, based on the page's root font size.</p>
+            </article>
+            <article class="help-article" id="help-labels">
+              <h3>Reading the labels</h3>
+              <div class="legend">
+                <code>(x) (y)</code><span>Start point (left, top)</span>
+                <code>(w) (h)</code><span>Box size (width, height)</span>
+                <code>(x) (y)</code><span class="soft">End point where the second pair sits at the right and bottom edges</span>
+                <code>(r) / (d)</code><span>Radius or diagonal length</span>
+                <code>(∠)</code><span>Angle of the diagonal in degrees</span>
+                <code>% × %</code><span class="soft">Box size as a share of the browser window (Percent style)</span>
+                <code>px²</code><span class="soft">Total box area in square units (px², mm², cm² and so on) (Area style)</span>
+              </div>
+              <p>Numbers are rounded for the selected Units setting: whole pixels, 1 decimal for mm, 2 decimals for cm, in and pc, and whole points by default.</p>
+            </article>
+            <article class="help-article" id="help-keys">
+              <h3>Keys</h3>
+              <p><span class="key">Arrows</span> nudge the end point by 1 screen pixel (<span class="key">Shift</span> + <span class="key">Arrows</span> by 10 pixels) whatever display unit is selected, <span class="key">Home</span> or a double click clears the box, <span class="key">C</span> copies the measurement, <span class="key">Esc</span> closes the on-page card first and then exits ruler mode.</p>
+            </article>
+            <article class="help-article" id="help-copy">
+              <h3>Copying a measurement</h3>
+              <p>Press <span class="key">C</span> while measuring to copy a line like <span class="key">320 × 48 px at (120, 340)</span> in the selected unit (for example <span class="key">84.7 × 12.7 mm at (31.8, 90) mm</span>) to the clipboard. A short flash on the info pill confirms it.</p>
+            </article>
+            <article class="help-article" id="help-styles">
+              <h3>Color and placement</h3>
+              <div class="legend">
+                <strong>Grayscale</strong><span>Neutral labels along the box edges and corners</span>
+                <strong>Colorful</strong><span>Colored tags for start, size and end points</span>
+                <strong>Circular</strong><span>Diagonal line across the box with a radius label</span>
+                <strong>Linear</strong><span>Diagonal line with round handles and diagonal length</span>
+                <strong>Angular</strong><span>Right triangle showing the diagonal angle in degrees</span>
+                <strong>Minimal</strong><span>Outline only, with a centered size pill and a small corner position tag</span>
+                <strong>Guides</strong><span>Four full-screen guide lines in the highlight color with an adjustable width; coordinates sit at the bottom and right edges</span>
+                <strong>Percent</strong><span>Normal yellow box showing the size in the selected unit and as a percentage of the browser window</span>
+                <strong>Spotlight</strong><span>Dims the page outside the box and shows a centered size pill with a corner position tag</span>
+                <strong>Rulers</strong><span>Bold tick bands along the top and left edges mark the box coordinates, with the size pill in the middle; they draw on top of the edge gauges when those are on</span>
+                <strong>Insets</strong><span>Shows how far the box sits from the top, bottom, left and right edges of the browser window</span>
+                <strong>Area</strong><span>Normal yellow box showing the size in the selected unit plus the total area in square units</span>
+              </div>
+              <p>Click a preview image or its name to select a style. Auto Color Adjustment keeps the lines readable on light and dark pages, and Move Metrics makes the labels follow the page while it scrolls.</p>
+            </article>
+            <article class="help-article" id="help-page">
+              <h3>This options page</h3>
+              <p>The Style button switches between the single scrolling page and tabs (Settings, Placement, Ruler Style and Help). On the single page, click a section header to fold it. The toolbar also has Reset (restore defaults), Export and Import (a JSON settings file), and the moon button for the dark theme.</p>
+            </article>
+            <article class="help-article" id="help-works">
+              <h3>Where it works</h3>
+              <p>On regular web pages and local files (enable "Allow access to file URLs" for the extension to measure local HTML files). Browser pages such as <span class="key">chrome://</span> pages and the Web Store cannot be measured - the toolbar icon shows a gray <span class="key">!</span> there.</p>
+            </article>
+          </div>
+        </details>
+      </div>
+    </div>
+    <div id="status" role="status" aria-live="polite"></div>
+    <input type="file" id="importfile" accept=".json,application/json" hidden>
+    <!-- -->
     <script type="text/javascript" src="options.js"></script>
+    <script type="text/javascript" src="resources/js/layout.js"></script>
+    <script type="text/javascript" src="resources/js/settings.js"></script>
+    <script type="text/javascript" src="resources/js/toolbar.js"></script>
+    <script type="text/javascript" src="resources/js/files.js"></script>
+    <script type="text/javascript" src="resources/js/help.js"></script>
+    <script type="text/javascript" src="resources/js/bind.js"></script>
   </body>
 </html>

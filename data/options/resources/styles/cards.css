@@ -1,0 +1,161 @@
+.tabs {
+  gap: 5px;
+  flex: none;
+  display: none;
+  margin: 0 0 10px 0;
+  border-bottom: solid 1px var(--border);
+}
+
+.tabs button {
+  margin: 0;
+  border: 0;
+  height: 48px;
+  font: inherit;
+  padding: 0 10px;
+  cursor: pointer;
+  min-width: 110px;
+  letter-spacing: 1px;
+  color: var(--fg-soft);
+  background: transparent;
+  transition: color 200ms;
+  border-bottom: solid 1px transparent;
+}
+
+.tabs button:hover {
+  color: var(--fg);
+}
+
+.tabs button.active {
+  color: var(--fg);
+  font-weight: 600;
+  border-bottom-color: var(--accent);
+}
+
+.panels {
+  display: block;
+}
+
+html[layout='tabs'] .tabs {
+  display: flex;
+}
+
+html[layout='tabs'] .panels {
+  display: none;
+}
+
+html[layout='tabs'] .panels.active {
+  flex: 1;
+  display: flex;
+  min-height: 0;
+  overflow-y: auto;
+  flex-direction: column;
+}
+
+.card {
+  margin: 0 0 15px 0;
+  border-radius: 5px;
+  box-shadow: var(--shadow);
+  border: solid 1px var(--border);
+  background-color: var(--bg-card);
+}
+
+.card .head {
+  height: 48px;
+  padding: 0 15px;
+  font-weight: 600;
+  line-height: 48px;
+  letter-spacing: 0.5px;
+  border-bottom: solid 1px var(--border);
+}
+
+.card .head::before {
+  content: '';
+  width: 10px;
+  height: 10px;
+  margin-right: 10px;
+  border-radius: 2px;
+  display: inline-block;
+  background-color: var(--accent);
+}
+
+details.card > summary.head {
+  cursor: pointer;
+  user-select: none;
+}
+
+details.card:not([open]) > summary.head {
+  border-bottom: 0;
+}
+
+html[layout='tabs'] details.card > summary.head {
+  cursor: default;
+  list-style: none;
+  pointer-events: none;
+}
+
+html[layout='tabs'] details.card > summary.head::marker {
+  content: '';
+}
+
+.row {
+  gap: 15px;
+  display: flex;
+  min-height: 58px;
+  padding: 10px 15px;
+  align-items: center;
+  border-bottom: solid 1px var(--border);
+}
+
+.row:last-child {
+  border-bottom: 0;
+}
+
+.row label {
+  flex: 1;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.row .name {
+  display: block;
+  font-weight: 600;
+}
+
+.row .note {
+  display: block;
+  margin-top: 5px;
+  font-size: 13px;
+  line-height: 18px;
+  color: var(--fg-soft);
+}
+
+.row input[type='checkbox'] {
+  flex: none;
+  width: 16px;
+  height: 16px;
+  margin: 10px;
+}
+
+.row select {
+  flex: none;
+  width: 170px;
+  height: 38px;
+  font: inherit;
+  cursor: pointer;
+  color: var(--fg);
+  max-width: 170px;
+  padding: 0 10px;
+  border-radius: 4px;
+  transition: border-color 150ms;
+  border: solid 1px var(--border);
+  background-color: var(--bg-card);
+}
+
+.row select:hover {
+  border-color: var(--fg-soft);
+}
+
+.row select:focus-visible {
+  outline-offset: 1px;
+  outline: solid 1px var(--accent);
+}

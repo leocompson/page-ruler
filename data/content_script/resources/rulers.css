@@ -1,0 +1,132 @@
+html[rulermode-rulers] {
+  --ruler-size: 22px;
+  --ruler-fg: #2b2b2b;
+  --ruler-font-size: 10px;
+  --ruler-tick: rgba(0, 0, 0, 0.1);
+  --ruler-edge: rgba(0, 0, 0, 0.12);
+  --ruler-bg: rgba(255, 255, 255, 0.88);
+  --ruler-tick-major: rgba(0, 0, 0, 0.26);
+}
+
+html[rulermode-rulers][rulermode-ruler-size='small'] {
+  --ruler-size: 18px;
+  --ruler-font-size: 9px;
+}
+
+html[rulermode-rulers][rulermode-ruler-size='large'] {
+  --ruler-size: 28px;
+  --ruler-font-size: 11px;
+}
+
+html[rulermode-rulers-dark] {
+  --ruler-fg: #ececf0;
+  --ruler-bg: rgba(58, 60, 66, 0.86);
+  --ruler-edge: rgba(255, 255, 255, 0.18);
+  --ruler-tick: rgba(255, 255, 255, 0.14);
+  --ruler-tick-major: rgba(255, 255, 255, 0.34);
+}
+
+html[rulermode-rulers][rulermode-ruler-lines='medium'] {
+  --ruler-tick: rgba(0, 0, 0, 0.2);
+  --ruler-tick-major: rgba(0, 0, 0, 0.42);
+}
+
+html[rulermode-rulers][rulermode-ruler-lines='strong'] {
+  --ruler-tick: rgba(0, 0, 0, 0.34);
+  --ruler-tick-major: rgba(0, 0, 0, 0.66);
+}
+
+html[rulermode-rulers-dark][rulermode-ruler-lines='medium'] {
+  --ruler-tick: rgba(255, 255, 255, 0.26);
+  --ruler-tick-major: rgba(255, 255, 255, 0.52);
+}
+
+html[rulermode-rulers-dark][rulermode-ruler-lines='strong'] {
+  --ruler-tick: rgba(255, 255, 255, 0.42);
+  --ruler-tick-major: rgba(255, 255, 255, 0.8);
+}
+
+html[rulermode][rulermode-rulers] {
+  --ruler-info-gap: calc(var(--ruler-size) + 5px);
+}
+
+.rulermode-ruler {
+  display: none;
+  border-width: 0 !important;
+  position: fixed !important;
+  font-weight: 600 !important;
+  letter-spacing: 0 !important;
+  text-shadow: none !important;
+  z-index: 2147483646 !important;
+  border-style: solid !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  color: var(--ruler-fg) !important;
+  line-height: var(--ruler-size) !important;
+  font-family: var(--ruler-font) !important;
+  border-color: var(--ruler-edge) !important;
+  opacity: var(--ruler-bar-opacity) !important;
+  background-color: var(--ruler-bg) !important;
+  font-size: var(--ruler-font-size) !important;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.14) !important;
+  background-image: repeating-linear-gradient(90deg, var(--ruler-tick) 0 1px, transparent 1px var(--ruler-minor, 10px)), repeating-linear-gradient(90deg, var(--ruler-tick-major) 0 1px, transparent 1px var(--ruler-major, 50px)) !important;
+}
+
+html[rulermode-rulers] .rulermode-ruler {
+  display: block !important;
+}
+
+.rulermode-ruler span {
+  padding-left: 5px !important;
+  position: absolute !important;
+  box-sizing: border-box !important;
+  height: var(--ruler-size) !important;
+}
+
+.rulermode-ruler-top {
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  border-bottom-width: 1px !important;
+  height: var(--ruler-size) !important;
+}
+
+.rulermode-ruler-top span {
+  top: 0 !important;
+}
+
+.rulermode-ruler-left {
+  left: 0 !important;
+  top: var(--ruler-size) !important;
+  border-right-width: 1px !important;
+  width: var(--ruler-size) !important;
+  height: calc(100% - var(--ruler-size)) !important;
+  background-position: 0 calc(0px - var(--ruler-size)) !important;
+  background-image: repeating-linear-gradient(0deg, var(--ruler-tick) 0 1px, transparent 1px var(--ruler-minor, 10px)), repeating-linear-gradient(0deg, var(--ruler-tick-major) 0 1px, transparent 1px var(--ruler-major, 50px)) !important;
+}
+
+.rulermode-ruler-left span {
+  left: 0 !important;
+  padding: 0 !important;
+  text-align: center !important;
+  width: var(--ruler-size) !important;
+  height: var(--ruler-size) !important;
+}
+
+.rulermode-mark {
+  width: 2px !important;
+  position: absolute !important;
+  pointer-events: none !important;
+  height: var(--ruler-size) !important;
+  background-color: var(--ruler-mark) !important;
+}
+
+.rulermode-mark-x {
+  top: 0 !important;
+}
+
+.rulermode-mark-y {
+  left: 0 !important;
+  height: 2px !important;
+  width: var(--ruler-size) !important;
+}

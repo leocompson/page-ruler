@@ -3,6 +3,216 @@ html[rulermode] * {
   user-select: none;
 }
 
+html[rulermode] {
+  --ruler-mark: #f5c400;
+  --ruler-info-gap: 5px;
+  --ruler-label-size: 14px;
+  --ruler-bar-opacity: 0.9;
+  --ruler-guide-width: 2px;
+  --ruler-label-color: #111;
+  --ruler-guide-shift: -1px;
+  --ruler-label-weight: 400;
+  --ruler-label-width: 110px;
+  --ruler-label-height: 32px;
+  --ruler-label-leading: 30px;
+  --ruler-font: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+html[rulermode][rulermode-label-size='10px'] {
+  --ruler-label-size: 10px;
+}
+
+html[rulermode][rulermode-label-size='11px'] {
+  --ruler-label-size: 11px;
+}
+
+html[rulermode][rulermode-label-size='12px'] {
+  --ruler-label-size: 12px;
+}
+
+html[rulermode][rulermode-label-size='13px'] {
+  --ruler-label-size: 13px;
+}
+
+html[rulermode][rulermode-label-size='14px'] {
+  --ruler-label-size: 14px;
+}
+
+html[rulermode][rulermode-label-size='15px'] {
+  --ruler-label-size: 15px;
+}
+
+html[rulermode][rulermode-label-size='16px'] {
+  --ruler-label-size: 16px;
+}
+
+html[rulermode][rulermode-label-size='18px'] {
+  --ruler-label-size: 18px;
+}
+
+html[rulermode][rulermode-label-size='20px'] {
+  --ruler-label-size: 20px;
+}
+
+html[rulermode][rulermode-label-weight='300'] {
+  --ruler-label-weight: 300;
+}
+
+html[rulermode][rulermode-label-weight='400'] {
+  --ruler-label-weight: 400;
+}
+
+html[rulermode][rulermode-label-weight='500'] {
+  --ruler-label-weight: 500;
+}
+
+html[rulermode][rulermode-label-weight='600'] {
+  --ruler-label-weight: 600;
+}
+
+html[rulermode][rulermode-label-weight='700'] {
+  --ruler-label-weight: 700;
+}
+
+html[rulermode][rulermode-label-weight='800'] {
+  --ruler-label-weight: 800;
+}
+
+html[rulermode][rulermode-label-weight='900'] {
+  --ruler-label-weight: 900;
+}
+
+html[rulermode][rulermode-label-color='black'] {
+  --ruler-label-color: #000000;
+}
+
+html[rulermode][rulermode-label-color='darkgray'] {
+  --ruler-label-color: #444444;
+}
+
+html[rulermode][rulermode-label-color='gray'] {
+  --ruler-label-color: #777777;
+}
+
+html[rulermode][rulermode-label-color='brown'] {
+  --ruler-label-color: #7a4a1e;
+}
+
+html[rulermode][rulermode-label-color='red'] {
+  --ruler-label-color: #c62828;
+}
+
+html[rulermode][rulermode-label-color='orange'] {
+  --ruler-label-color: #d35400;
+}
+
+html[rulermode][rulermode-label-color='gold'] {
+  --ruler-label-color: #a17a00;
+}
+
+html[rulermode][rulermode-label-color='green'] {
+  --ruler-label-color: #2e7d32;
+}
+
+html[rulermode][rulermode-label-color='teal'] {
+  --ruler-label-color: #00796b;
+}
+
+html[rulermode][rulermode-label-color='blue'] {
+  --ruler-label-color: #1565c0;
+}
+
+html[rulermode][rulermode-label-color='indigo'] {
+  --ruler-label-color: #3f51b5;
+}
+
+html[rulermode][rulermode-label-color='purple'] {
+  --ruler-label-color: #7b1fa2;
+}
+
+html[rulermode][rulermode-label-color='pink'] {
+  --ruler-label-color: #c2185b;
+}
+
+html[rulermode][rulermode-ruler-width='1px'] {
+  --ruler-guide-width: 1px;
+  --ruler-guide-shift: 0px;
+}
+
+html[rulermode][rulermode-ruler-width='3px'] {
+  --ruler-guide-width: 3px;
+  --ruler-guide-shift: -1px;
+}
+
+html[rulermode][rulermode-ruler-width='4px'] {
+  --ruler-guide-width: 4px;
+  --ruler-guide-shift: -2px;
+}
+
+html[rulermode][rulermode-ruler-font='sans'] {
+  --ruler-font: Arial, Helvetica, sans-serif;
+}
+
+html[rulermode][rulermode-ruler-font='serif'] {
+  --ruler-font: Georgia, 'Times New Roman', serif;
+}
+
+html[rulermode][rulermode-ruler-font='mono'] {
+  --ruler-font: ui-monospace, 'Cascadia Mono', Consolas, 'Courier New', monospace;
+}
+
+html[rulermode][rulermode-ruler-font='verdana'] {
+  --ruler-font: Verdana, Geneva, sans-serif;
+}
+
+html[rulermode][rulermode-ruler-font='tahoma'] {
+  --ruler-font: Tahoma, Verdana, sans-serif;
+}
+
+html[rulermode][rulermode-ruler-font='trebuchet'] {
+  --ruler-font: 'Trebuchet MS', Tahoma, sans-serif;
+}
+
+html[rulermode][rulermode-ruler-font='times'] {
+  --ruler-font: 'Times New Roman', Times, serif;
+}
+
+html[rulermode][rulermode-ruler-font='palatino'] {
+  --ruler-font: 'Palatino Linotype', 'Book Antiqua', Palatino, serif;
+}
+
+html[rulermode][rulermode-ruler-font='courier'] {
+  --ruler-font: 'Courier New', Courier, monospace;
+}
+
+html[rulermode][rulermode-ruler-font='comic'] {
+  --ruler-font: 'Comic Sans MS', 'Comic Sans', cursive;
+}
+
+html[rulermode][rulermode-ruler-opacity='soft'] {
+  --ruler-bar-opacity: 0.72;
+}
+
+html[rulermode][rulermode-ruler-opacity='solid'] {
+  --ruler-bar-opacity: 1;
+}
+
+html[rulermode][rulermode-ruler-color='blue'] {
+  --ruler-mark: #3b82f6;
+}
+
+html[rulermode][rulermode-ruler-color='green'] {
+  --ruler-mark: #22c55e;
+}
+
+html[rulermode][rulermode-ruler-color='red'] {
+  --ruler-mark: #ef4444;
+}
+
+html[rulermode][rulermode-ruler-color='pink'] {
+  --ruler-mark: #ec4899;
+}
+
 .rulermode-container {
   top: 0 !important;
   left: 0 !important;
@@ -20,7 +230,7 @@ html[rulermode] * {
   z-Index: 2147483644 !important;
   box-sizing: border-box !important;
   background-color: transparent !important;
-  background-image: linear-gradient(rgba(0, 0, 0, 0.05) 1px, transparent 0), linear-gradient(90deg, rgba(0, 0, 0, 0.05) 1px, transparent 0);
+  background-image: linear-gradient(rgba(128, 128, 128, 0.22) 1px, transparent 0), linear-gradient(90deg, rgba(128, 128, 128, 0.22) 1px, transparent 0);
   background-size: 1px 51px, 51px 1px, 0 0, 0 0;
   background-position: 0 -1px, -1px 0, 0 0, 0 0;
 }
@@ -76,17 +286,43 @@ html[rulermode] * {
 
 .rulermode-rectangle[placement='linear'],
 .rulermode-rectangle[placement='angular'],
-.rulermode-rectangle[placement='circular'] {
+.rulermode-rectangle[placement='circular'],
+.rulermode-rectangle[placement='guides'],
+.rulermode-rectangle[placement='ticks'] {
   border-width: 0 !important;
   background-color: unset !important;
+}
+
+.rulermode-rectangle[placement='minimal'] {
+  border-color: var(--ruler-mark, #f5c400) !important;
+  background-color: unset !important;
+}
+
+.rulermode-rectangle[placement='spotlight'] {
+  overflow: visible !important;
+  border-color: var(--ruler-mark, #f5c400) !important;
+  box-shadow: 0 0 0 9999px rgba(0, 0, 0, 0.45) !important;
+}
+
+html[rulermode] .rulermode-rectangle div[auto] {
+  width: auto !important;
+  max-width: 220px !important;
+  min-width: 0 !important;
+}
+
+html[rulermode] .rulermode-rectangle div[center] {
+  width: auto !important;
+  max-width: 320px !important;
+  min-width: 0 !important;
+  transform: translateX(-50%) !important;
 }
 
 .rulermode-rectangle[placement='colorful']:before {
   top: -1px !important;
   z-index: 1 !important;
-  width: 8px !important;
+  width: 10px !important;
   right: 100% !important;
-  height: 8px !important;
+  height: 10px !important;
   content: '' !important;
   position: absolute !important;
   border-radius: 50% !important;
@@ -97,8 +333,8 @@ html[rulermode] * {
 .rulermode-rectangle[placement='colorful']:after {
   top: 100% !important;
   z-index: 1 !important;
-  width: 8px !important;
-  height: 8px !important;
+  width: 10px !important;
+  height: 10px !important;
   content: '' !important;
   right: -1px !important;
   border-radius: 50% !important;
@@ -112,18 +348,19 @@ html[rulermode] * {
   text-align: center;
   margin: 0 !important;
   padding: 0 !important;
-  color: #111 !important;
+  color: var(--ruler-label-color, #111) !important;
   border: none !important;
   direction: ltr !important;
   position: fixed !important;
-  font-size: 14px !important;
   box-shadow: none !important;
+  font-size: var(--ruler-label-size, 14px) !important;
   border-radius: 0 !important;
-  font-weight: 600 !important;
+  font-weight: var(--ruler-label-weight, 400) !important;
   user-select: none !important;
   text-shadow: none !important;
+  line-height: var(--ruler-label-leading, calc(var(--ruler-label-height, 32px) - 2px)) !important;
   pointer-events: none !important;
-  font-family: monospace !important;
+  font-family: var(--ruler-font, system-ui, sans-serif) !important;
   box-sizing: border-box !important;
   background-color: #fff !important;
   outline: solid 5px #fff !important;
@@ -139,74 +376,264 @@ html[rulermode] * {
 .rulermode-rectangle div {
   text-align: center;
   margin: 1px !important;
-  color: #111 !important;
-  height: 32px !important;
-  width: 110px !important;
+  height: var(--ruler-label-height, 32px) !important;
+  color: var(--ruler-label-color, #111) !important;
+  width: var(--ruler-label-width, 110px) !important;
   padding: 0 5px !important;
   direction: ltr !important;
-  font-size: 14px !important;
-  min-width: 110px !important;
-  max-width: 110px !important;
-  min-height: 32px !important;
-  max-height: 32px !important;
   box-shadow: none !important;
+  font-size: var(--ruler-label-size, 14px) !important;
+  min-width: var(--ruler-label-width, 110px) !important;
+  max-width: var(--ruler-label-width, 110px) !important;
+  min-height: var(--ruler-label-height, 32px) !important;
+  max-height: var(--ruler-label-height, 32px) !important;
   border-radius: 0 !important;
-  font-weight: 600 !important;
   overflow: hidden !important;
-  line-height: 32px !important;
+  font-weight: var(--ruler-label-weight, 400) !important;
   user-select: none !important;
   text-shadow: none !important;
   position: absolute !important;
+  line-height: var(--ruler-label-leading, calc(var(--ruler-label-height, 32px) - 2px)) !important;
   letter-spacing: 1px !important;
   white-space: nowrap !important;
-  font-family: monospace !important;
   box-sizing: border-box !important;
   background-color: #fff !important;
   text-overflow: ellipsis !important;
+  font-family: var(--ruler-font, system-ui, sans-serif) !important;
   border: solid 1px rgba(0, 0, 0, 0.15) !important;
 }
 
 .rulermode-info {
-  top: 1px !important;
-  left: 1px !important;
+  top: var(--ruler-info-gap, 5px) !important;
+  left: var(--ruler-info-gap, 5px) !important;
+  gap: 5px !important;
   margin: 0 !important;
   border: 0 !important;
   opacity: 1 !important;
-  color: #333 !important;
-  width: 128px !important;
+  width: 230px !important;
   outline: none !important;
-  display: block !important;
+  color: #2a2405 !important;
+  display: flex !important;
   direction: ltr !important;
   position: fixed !important;
-  font-size: 11px !important;
-  max-width: 128px !important;
-  min-width: 128px !important;
-  box-shadow: none !important;
-  border-radius: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  max-width: 480px !important;
+  min-width: 135px !important;
+  font-weight: 600 !important;
   user-select: none !important;
+  align-items: center !important;
   text-shadow: none !important;
-  padding: 7px 10px !important;
-  text-align: center !important;
-  letter-spacing: 1px !important;
+  padding: 0 10px !important;
+  border-radius: 3px !important;
+  text-align: left !important;
+  white-space: nowrap !important;
   z-index: 2147483647 !important;
   visibility: visible !important;
-  font-weight: 600 !important;
+  letter-spacing: 0.2px !important;
   box-sizing: border-box !important;
-  font-family: arial,sans-serif !important;
+  font-variant-numeric: tabular-nums !important;
   background-color: rgb(245, 196, 0) !important;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.28) !important;
+  font-family: var(--ruler-font, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif) !important;
+}
+
+html[rulermode-info-grow] .rulermode-info {
+  width: max-content !important;
+  min-width: 230px !important;
+  max-width: min(480px, calc(100vw - var(--ruler-info-gap, 5px) - 5px)) !important;
+}
+
+.rulermode-info-text {
+  margin: 0 !important;
+  padding: 0 !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  overflow: hidden !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+  text-overflow: ellipsis !important;
+}
+
+.rulermode-info-gear {
+  margin: 0 -10px 0 0 !important;
+  border: 0 !important;
+  width: 32px !important;
+  height: 32px !important;
+  color: #2a2405 !important;
+  padding: 5px !important;
+  cursor: pointer !important;
+  display: inline-flex !important;
+  flex: 0 0 auto !important;
+  line-height: 0 !important;
+  font-size: 0 !important;
+  appearance: none !important;
+  align-items: center !important;
+  border-radius: 0 3px 3px 0 !important;
+  box-shadow: none !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background-color: transparent !important;
+}
+
+.rulermode-info-gear:hover {
+  background-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+.rulermode-info-gear:focus-visible {
+  outline: 2px solid rgba(0, 0, 0, 0.55) !important;
+  outline-offset: 1px !important;
+}
+
+.rulermode-info-gear svg {
+  width: 17px !important;
+  height: 17px !important;
+  display: block !important;
+  pointer-events: none !important;
+}
+
+html[rulermode-tool='off'] .rulermode-info-gear {
+  display: none !important;
+}
+
+html[rulermode-info='off'] .rulermode-info {
+  display: none !important;
+}
+
+.rulermode-guides {
+  top: 0 !important;
+  left: 0 !important;
+  border: 0 !important;
+  margin: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  display: none;
+  padding: 0 !important;
+  direction: ltr !important;
+  position: fixed !important;
+  pointer-events: none !important;
+  z-index: 2147483644 !important;
+  box-sizing: border-box !important;
+}
+
+.rulermode-guide {
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: fixed !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) !important;
+  background-color: var(--ruler-mark, #f5c400) !important;
+}
+
+.rulermode-guide[axis='x'] {
+  top: 0 !important;
+  height: 100% !important;
+  width: var(--ruler-guide-width, 2px) !important;
+  transform: translateX(var(--ruler-guide-shift, -1px)) !important;
+}
+
+.rulermode-guide[axis='y'] {
+  left: 0 !important;
+  width: 100% !important;
+  height: var(--ruler-guide-width, 2px) !important;
+  transform: translateY(var(--ruler-guide-shift, -1px)) !important;
+}
+
+.rulermode-ticks {
+  top: 0 !important;
+  left: 0 !important;
+  border: 0 !important;
+  margin: 0 !important;
+  width: 0 !important;
+  height: 0 !important;
+  display: none;
+  padding: 0 !important;
+  direction: ltr !important;
+  position: fixed !important;
+  pointer-events: none !important;
+  z-index: 2147483647 !important;
+  box-sizing: border-box !important;
+}
+
+.rulermode-tickband {
+  border: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block !important;
+  position: fixed !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  max-width: none !important;
+  max-height: none !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) !important;
+  background-color: var(--ruler-mark, #f5c400) !important;
+}
+
+.rulermode-tickband::before,
+.rulermode-tickband::after {
+  width: 3px !important;
+  height: 18px !important;
+  content: '' !important;
+  position: absolute !important;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.4) !important;
+  background-color: var(--ruler-mark, #f5c400) !important;
+}
+
+.rulermode-tickband[axis='x'] {
+  top: 0 !important;
+  height: 6px !important;
+}
+
+.rulermode-tickband[axis='x']::before {
+  top: 0 !important;
+  left: -1px !important;
+}
+
+.rulermode-tickband[axis='x']::after {
+  top: 0 !important;
+  right: -1px !important;
+}
+
+.rulermode-tickband[axis='y'] {
+  left: 0 !important;
+  width: 6px !important;
+}
+
+.rulermode-tickband[axis='y']::before {
+  width: 18px !important;
+  height: 3px !important;
+  top: -1px !important;
+  left: 0 !important;
+}
+
+.rulermode-tickband[axis='y']::after {
+  width: 18px !important;
+  height: 3px !important;
+  bottom: -1px !important;
+  left: 0 !important;
+}
+
+.rulermode-copy {
+  top: 0 !important;
+  border: 0 !important;
+  margin: 0 !important;
+  opacity: 0 !important;
+  padding: 0 !important;
+  left: -9999px !important;
+  position: fixed !important;
 }
 
 @media only screen and (hover: none) and (pointer: coarse) {
   html[rulermode], 
   html[rulermode] body {
     overflow: hidden;
-  }
-}
-
-@-moz-document url-prefix() {
-  .rulermode-info,
-  .rulermode-circle div,
-  .rulermode-rectangle div {
-    font-family: monaco, 'andale mono', 'lucida console', 'courier new', monospace !important;
   }
 }

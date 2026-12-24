@@ -1,0 +1,67 @@
+@media (max-width: 700px) {
+  body {
+    padding-top: 42px;
+  }
+
+  .toolbar {
+    width: 100%;
+  }
+
+  .toolbar table {
+    display: flex;
+  }
+
+  .toolbar tbody, .toolbar tr {
+    display: contents;
+  }
+
+  .toolbar table tr td {
+    width: auto;
+    flex: 1;
+  }
+
+  .logo {
+    height: 64px;
+    margin: 10px 0;
+  }
+
+  .content {
+    padding: 50px 15px 25px 15px;
+  }
+
+  html[layout='tabs'] .content {
+    padding-top: 0;
+  }
+
+  html[layout='simple'] .help-header {
+    top: 42px;
+  }
+
+  .tabs button {
+    flex: 1;
+    min-width: 0;
+    padding: 0 5px;
+    font-size: 12px;
+    letter-spacing: 0;
+    white-space: nowrap;
+  }
+
+  .metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .metrics.big .metric .previews {
+    grid-template-columns: 1fr;
+  }
+
+  #status {
+    max-width: calc(100% - 32px);
+    text-align: center;
+  }
+}
+
+@media (max-width: 420px) {
+  .tabs button {
+    font-size: 11px;
+  }
+}

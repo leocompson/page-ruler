@@ -1,0 +1,11 @@
+.rulermode-snap {
+  display: none;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: fixed !important;
+  z-index: 2147483643 !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+  border: 1px dashed #f5c400 !important;
+  background-color: rgb(245 196 0 / 8%) !important;
+}
